@@ -400,6 +400,193 @@
           ]
         }
       ]
+    },
+    {
+      "id": "san-isidro",
+      "name": "Sede San Isidro",
+      "tagline": "Jardines, piscina y vida social en el corazón de San Isidro.",
+      "description": "Contenido de prueba. Reemplazar con la reseña oficial de la sede.",
+      "startScene": "si-ingreso-jose-granda",
+      "scenes": [
+        {
+          "id": "si-ingreso-jose-granda",
+          "name": "Ingreso José Granda",
+          "pano": "panos/si-ingreso-jose-granda.jpg",
+          "thumb": "panos/si-ingreso-jose-granda-thumb.jpg",
+          "map": {
+            "x": 10,
+            "y": 80
+          },
+          "initialView": {
+            "yaw": 10,
+            "pitch": 0,
+            "fov": 90
+          },
+          "description": "Acceso a la sede San Isidro. Texto de prueba.",
+          "hotspots": [
+            {
+              "type": "link",
+              "yaw": 10,
+              "pitch": -15,
+              "target": "si-jardin-palmeras",
+              "label": "Jardín de palmeras"
+            }
+          ]
+        },
+        {
+          "id": "si-jardin-palmeras",
+          "name": "Jardín de palmeras",
+          "pano": "panos/si-jardin-palmeras.jpg",
+          "thumb": "panos/si-jardin-palmeras-thumb.jpg",
+          "map": {
+            "x": 30,
+            "y": 60
+          },
+          "initialView": {
+            "yaw": -100,
+            "pitch": 0,
+            "fov": 90
+          },
+          "description": "Áreas verdes junto a la piscina. Texto de prueba.",
+          "hotspots": [
+            {
+              "type": "link",
+              "yaw": 100,
+              "pitch": -15,
+              "target": "si-ingreso-jose-granda",
+              "label": "Ingreso José Granda"
+            },
+            {
+              "type": "link",
+              "yaw": -100,
+              "pitch": -10,
+              "target": "si-camerinos",
+              "label": "Camerinos"
+            }
+          ]
+        },
+        {
+          "id": "si-camerinos",
+          "name": "Camerinos",
+          "pano": "panos/si-camerinos.jpg",
+          "thumb": "panos/si-camerinos-thumb.jpg",
+          "map": {
+            "x": 50,
+            "y": 52
+          },
+          "initialView": {
+            "yaw": 105,
+            "pitch": 0,
+            "fov": 90
+          },
+          "description": "Galería de camerinos frente a la piscina. Texto de prueba.",
+          "hotspots": [
+            {
+              "type": "link",
+              "yaw": -100,
+              "pitch": -5,
+              "target": "si-jardin-palmeras",
+              "label": "Jardín de palmeras"
+            },
+            {
+              "type": "link",
+              "yaw": 105,
+              "pitch": -3,
+              "target": "si-camerinos-2",
+              "label": "Camerinos (2)"
+            }
+          ]
+        },
+        {
+          "id": "si-camerinos-2",
+          "name": "Camerinos (2)",
+          "pano": "panos/si-camerinos-2.jpg",
+          "thumb": "panos/si-camerinos-2-thumb.jpg",
+          "map": {
+            "x": 68,
+            "y": 45
+          },
+          "initialView": {
+            "yaw": 5,
+            "pitch": 0,
+            "fov": 90
+          },
+          "description": "Continuación de la galería de camerinos. Texto de prueba.",
+          "hotspots": [
+            {
+              "type": "link",
+              "yaw": -160,
+              "pitch": -3,
+              "target": "si-camerinos",
+              "label": "Camerinos"
+            },
+            {
+              "type": "link",
+              "yaw": 5,
+              "pitch": -5,
+              "target": "si-caja",
+              "label": "Caja"
+            }
+          ]
+        },
+        {
+          "id": "si-caja",
+          "name": "Caja",
+          "pano": "panos/si-caja.jpg",
+          "thumb": "panos/si-caja-thumb.jpg",
+          "map": {
+            "x": 80,
+            "y": 62
+          },
+          "initialView": {
+            "yaw": -22,
+            "pitch": 0,
+            "fov": 90
+          },
+          "description": "Zona de atención y caja. Texto de prueba.",
+          "hotspots": [
+            {
+              "type": "link",
+              "yaw": 100,
+              "pitch": -3,
+              "target": "si-camerinos-2",
+              "label": "Camerinos (2)"
+            },
+            {
+              "type": "link",
+              "yaw": -22,
+              "pitch": -5,
+              "target": "si-havanna",
+              "label": "Havanna"
+            }
+          ]
+        },
+        {
+          "id": "si-havanna",
+          "name": "Havanna",
+          "pano": "panos/si-havanna.jpg",
+          "thumb": "panos/si-havanna-thumb.jpg",
+          "map": {
+            "x": 90,
+            "y": 80
+          },
+          "initialView": {
+            "yaw": -35,
+            "pitch": 0,
+            "fov": 90
+          },
+          "description": "Plaza y acceso a Havanna. Texto de prueba.",
+          "hotspots": [
+            {
+              "type": "link",
+              "yaw": -35,
+              "pitch": -8,
+              "target": "si-caja",
+              "label": "Caja"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

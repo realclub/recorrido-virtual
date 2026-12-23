@@ -39,7 +39,9 @@ h1 {
   strong { color: var(--secondary-light); margin-right: 4px; }
 }
 
-.venues { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; max-width: 1000px; }
+.venues { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; max-width: 1200px; }
+/* con 3 sedes: una sola fila en pantallas anchas */
+@media (min-width: 900px) { .venues { grid-template-columns: repeat(3, 1fr); } }
 .card {
   position: relative; display: block; border-radius: 20px; overflow: hidden; aspect-ratio: 4 / 3;
   color: #fff; text-decoration: none; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35); isolation: isolate;
